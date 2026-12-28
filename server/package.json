@@ -1,0 +1,26 @@
+
+{
+  "name": "doctor-appointment-server",
+  "version": "1.0.0",
+  "description": "Firebase-authenticated JSON-backed doctor appointment API",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon --watch src --ext js,mjs,cjs src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "firebase-admin": "^14.7.0",
+    "luxon": "^3.7.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

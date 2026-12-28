@@ -1,0 +1,44 @@
+
+# Dependencies
+node_modules/
+server/node_modules/
+
+# Build files
+dist/
+dist-ssr/
+coverage/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+server/.env
+server/.env.*
+!server/.env.example
+
+# Firebase secrets
+*-firebase-adminsdk-*.json
+serviceAccountKey.json
+firebase-admin-key.json
+
+# Private database
+server/data/data.json
+server/data/*.tmp
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Local files
+*.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.sw?
+
+.firebase/
